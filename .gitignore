@@ -1,0 +1,10 @@
+node_modules
+dist
+.env
+.env.local
+*.log
+graphify-out/
+.agents/
+GEMINI.md
+AGENTS.md
+CLAUDE.md
